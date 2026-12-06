@@ -2,11 +2,7 @@
 
 ![SSsan-00 | 開発支援・コード解析・移行](assets/profile-banner.svg)
 
-# コードの流れと変更点を、追える形に。
-
-C#やSQLを読み解くツールと、PHPからC#への移行を支援するツールを作っています。解析やAIの出力をそのまま信じるのではなく、**元のコードと検証結果を見比べて判断できること**を大切にしています。
-
-## 代表作
+## 主なプロジェクト
 
 ### [C# Flow Viewer](https://github.com/SSsan-00/csharp-flow-viewer)
 
