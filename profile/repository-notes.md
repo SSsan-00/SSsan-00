@@ -1,4 +1,4 @@
-<!-- Generated from public repository metadata, README files, manifests, and repository languages on 2026-12-07. -->
+<!-- Generated from public repository metadata, README files, manifests, and repository languages on 2026-12-08. -->
 <!-- Edit profile/intro.md for the introduction and featured projects. Edit scripts/update-readme.mjs for generated data. -->
 
 # 公開リポジトリの技術メモ
@@ -49,7 +49,7 @@ GitHubの活動履歴を表示しています。
 pie showData
   title Public Repository Skill Signals
   "C# / .NET analysis tools" : 16
-  "TypeScript / browser tools" : 13
+  "TypeScript / browser tools" : 14
   "Automation / PowerShell / VBA" : 18
   "Rust / low-level experiments" : 5
   "Editor / terminal configuration" : 2
@@ -62,7 +62,7 @@ pie showData
   title Output Types
   "Static analysis / code parsing" : 21
   "Windows GUI / CLI tools" : 20
-  "Single HTML / browser apps" : 17
+  "Single HTML / browser apps" : 18
   "Reports / Excel automation" : 13
   "Learning / systems experiments" : 8
   "Editor / terminal configuration" : 2
